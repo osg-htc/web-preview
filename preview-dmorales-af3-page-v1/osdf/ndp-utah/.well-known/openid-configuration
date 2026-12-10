@@ -1,4 +1,0 @@
-{  
-    "issuer":"https://osg-htc.org/osdf/ndp-utah",
-    "jwks_uri":"https://osg-htc.org/osdf/ahurt/oauth2/ndp-utah"
-}

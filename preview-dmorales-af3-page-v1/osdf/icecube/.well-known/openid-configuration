@@ -1,4 +1,0 @@
-{  
-    "issuer":"https://osg-htc.org/osdf/icecube",
-    "jwks_uri":"https://osg-htc.org/osdf/icecube/oauth2/keys"
-}
